@@ -19,6 +19,6 @@ class Nightlight < Formula
   end
 
   test do
-    system "#{bin}/nightlight", "--help"
+    system bin/"nightlight", "--help"
   end
 end
