@@ -3,17 +3,19 @@
 
 # Formula for nightlight, a CLI for macOS Night Shift configuration.
 class Nightlight < Formula
+  version "1.2.0"
+  sha256 "343677ec83f380eb4ad1197b86f2e973e95438041cd32be7dc2c241875aad20b"
+
+  url "https://github.com/smudge/nightlight/releases/download/v#{version}/nightlight-v#{version}-aarch64-apple-darwin.tar.gz"
+  name "nightlight"
   desc "CLI for configuring 'Night Shift' on macOS"
   homepage "https://github.com/smudge/nightlight"
-  url "https://github.com/smudge/nightlight/releases/download/v#{version}/nightlight.arm64"
-  version "1.0.0"
-  sha256 "3ed2082d2a3c4fb76be4380e3c4870f8106bcec3ce06bf27d3b94fa1fb8e2057"
 
   depends_on arch: :arm64
   depends_on macos: :big_sur
 
   def install
-    bin.install "nightlight.arm64" => "nightlight"
+    bin.install "nightlight"
   end
 
   test do
