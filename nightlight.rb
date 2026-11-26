@@ -7,7 +7,6 @@ class Nightlight < Formula
   sha256 "343677ec83f380eb4ad1197b86f2e973e95438041cd32be7dc2c241875aad20b"
 
   url "https://github.com/smudge/nightlight/releases/download/v#{version}/nightlight-v#{version}-aarch64-apple-darwin.tar.gz"
-  name "nightlight"
   desc "CLI for configuring 'Night Shift' on macOS"
   homepage "https://github.com/smudge/nightlight"
 
