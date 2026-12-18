@@ -1,4 +1,4 @@
-cask "quicknfo" do
+cask "vigo-quicknfo" do
   version "2.0.0"
   sha256 "ee43be6501fd2dd1bb78cd7ac0d8ad9f5c0e09f67de2aca3d112a5301ee9ad87"
 
